@@ -136,7 +136,7 @@ The provider registration is deliberately kept to the bare minimum required by t
 
 The relevant registry location is:
 
-`HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\WWAN_GPS_Sensor`
+`HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\GPSTime`
 
 The following three registry values are required:
 
@@ -155,8 +155,8 @@ Save as `install.reg`:
 ```reg
 Windows Registry Editor Version 5.00
 
-[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\WWAN_GPS_Sensor]
-"DllName"="C:\\Windows\\System32\\WWAN_GPS_Sensor.dll"
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\GPSTime]
+"DllName"="C:\\Windows\\System32\\GPSTime.dll"
 "Enabled"=dword:00000001
 "InputProvider"=dword:00000001
 ```
@@ -301,7 +301,7 @@ net stop w32time
 Remove the provider registration:
 
 ```cmd
-reg delete "HKLM\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\WWAN_GPS_Sensor" /f
+reg delete "HKLM\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\GPSTime" /f
 ```
 
 Restart the service:
