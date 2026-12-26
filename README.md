@@ -1,6 +1,6 @@
 # GPS Windows Time Provider
 
-A little Windows internals experiment: using a GPS location sensor as a time source for the Windows Time Service.
+A little Windows internals experiment: using a laptop's WWAN GPS sensor as a time source for the Windows Time Service.
 
 ## What is this?
 
