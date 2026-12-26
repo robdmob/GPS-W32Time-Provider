@@ -1,0 +1,6 @@
+Windows Registry Editor Version 5.00
+
+[HKEY_LOCAL_MACHINE\SYSTEM\CurrentControlSet\Services\W32Time\TimeProviders\GPSTime]
+"DllName"="%SystemRoot%\\System32\\GPSTime.dll"
+"Enabled"=dword:00000001
+"InputProvider"=dword:00000001
